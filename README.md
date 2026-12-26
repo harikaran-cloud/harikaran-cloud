@@ -1,5 +1,5 @@
 
-# Hi, I'm Harikaran L 👋
+# Hi, I'm HARIKARAN L 👋
 
 ### AWS Cloud Engineer | Linux System Administrator | DevOps Engineer
 
