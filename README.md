@@ -54,7 +54,7 @@ AWS Cloud Engineer | DevOps Engineer | Cloud Infrastructure Engineer
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/harikaran-cloud
-- LinkedIn: Add your LinkedIn URL here
+- LinkedIn: https://www.linkedin.com/in/hari-karan-0727a2449
 
 ---
 ⭐ Thanks for visiting my profile!
